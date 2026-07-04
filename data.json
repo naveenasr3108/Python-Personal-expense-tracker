@@ -1,0 +1,17 @@
+{
+    "budget": 100.0,
+    "transactions": [
+        {
+            "type": "Income",
+            "amount": 1000.0,
+            "category": "testcase",
+            "description": "testcase"
+        },
+        {
+            "type": "Expense",
+            "amount": 200.0,
+            "category": "testcase",
+            "description": "testcase"
+        }
+    ]
+}
